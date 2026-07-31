@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drone-telemetry-analyzer"
+version = "0.1.0"
+description = "CLI tool for analyzing drone telemetry logs, calculating flight metrics, detecting anomalies, and exporting reports & KML trajectories."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+drone-analyzer = "drone_telemetry_analyzer.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["drone_telemetry_analyzer*"]
