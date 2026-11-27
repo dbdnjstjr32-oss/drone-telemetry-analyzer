@@ -2,6 +2,25 @@
 
 A lightweight, robust Command Line Interface (CLI) tool for parsing, analyzing, and detecting safety anomalies in drone flight telemetry logs (`CSV` and `JSON` formats). It calculates key flight metrics, detects real-time flight anomalies, and exports comprehensive summary reports alongside 3D geospatial `.kml` trajectories for visualization in Google Earth.
 
+<div align="center">
+
+<img src="docs/media/demo.gif" alt="Drone Telemetry Analyzer CLI 실행 및 HTML 대시보드 데모" width="100%" />
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/media/cli_output.png" alt="CLI 비행 지표 및 이상 징후 분석 출력" width="100%" /><br/>
+      <sub><b>CLI 비행 지표 · 이상 징후(속도 급등/저전압) 탐지</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/media/dashboard.png" alt="인터랙티브 Leaflet 궤적 및 Chart.js 대시보드" width="100%" /><br/>
+      <sub><b>자동 생성 인터랙티브 지도 궤적 & 속도/고도 차트</b></sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
 ---
 
 ## 🚀 Key Features
